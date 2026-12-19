@@ -6,29 +6,36 @@ jobs:
     steps:
       - name: Look at the sources
         run: |
-          UA="Mozilla/5.0 (X11; Linux x86_64) kenya-fuel-tracker/1.0"
-          curl -sSL -A "$UA" -o epra.html -w "epra %{http_code} %{size_download}\n" https://www.epra.go.ke/pump-prices || true
-          curl -sSL -A "$UA" -o cbk.html -w "cbk %{http_code} %{size_download}\n" https://www.centralbank.go.ke/inflation-rates/ || true
-          curl -sSL -A "$UA" -o mei.html -w "mei %{http_code} %{size_download}\n" https://www.centralbank.go.ke/monthly-economic-indicators/ || true
+          UA="Mozilla/5.0 (X11; Linux x86_64) fuel-tracker/1.0"
+          curl -sSL -A "$UA" -o epra.html https://www.epra.go.ke/pump-prices
           python3 - <<'PY'
-          import re
+          import re, collections
           e = open("epra.html", encoding="utf-8", errors="replace").read()
-          print("EPRA len", len(e))
-          i = e.find("Nairobi")
-          print("EPRA first Nairobi context:\n", e[max(0, i-2500):i+800])
-          print("EPRA table tags:", len(re.findall(r"<table", e)), "tr:", len(re.findall(r"<tr", e)))
-          print("EPRA pager:", re.findall(r'href="[^"]*page=[^"]*"', e)[:10])
-          print("EPRA selects:", re.findall(r'<select[^>]*>', e)[:10])
-          j = e.rfind("Nairobi")
-          print("EPRA last Nairobi context:\n", e[j-1500:j+300])
-          c = open("cbk.html", encoding="utf-8", errors="replace").read()
-          print("CBK len", len(c))
-          k = c.find("Annual Average Inflation")
-          print("CBK table context:\n", c[max(0,k-3000):k+3000])
-          print("CBK scripts:", re.findall(r'<script[^>]*src="([^"]+)"', c))
-          inl = [s for s in re.findall(r"<script[^>]*>(.*?)</script>", c, re.S) if "nflation" in s or "ajax" in s.lower()]
-          for s in inl[:4]: print("CBK inline script:\n", s[:2500])
-          mm = open("mei.html", encoding="utf-8", errors="replace").read()
-          print("MEI len", len(mm))
-          print("MEI pdf links:", re.findall(r'href="([^"]*monthly_economic_indicators[^"]*\.pdf)"', mm)[:20])
+          t = e.find("<table")
+          print("TABLE START:\n", e[t:t+3500])
+          end = e.find("</table>", t)
+          print("TABLE END:\n", e[end-2500:end+20])
+          rows = re.findall(r"<tr.*?</tr>", e[t:end], re.S)
+          print("rows", len(rows))
+          periods = collections.Counter()
+          for r in rows[1:]:
+              cells = [re.sub(r"<[^>]+>", "", c).strip() for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", r, re.S)]
+              if len(cells) >= 3:
+                  periods[tuple(cells[:2])] += 1
+          print("periods", len(periods))
+          for p, n in sorted(periods.items())[:60]:
+              print(p, n)
           PY
+          for u in \
+            "https://www.knbs.or.ke/consumer-price-indices/" \
+            "https://www.knbs.or.ke/cpi-and-inflation-rates/" \
+            "https://api.worldbank.org/v2/country/KEN/indicator/FP.CPI.TOTL.ZG?format=json&per_page=5" \
+            "https://api.imf.org/external/sdmx/2.1/dataflow" \
+            "https://api.imf.org/external/sdmx/2.1/data/IMF.STA,CPI/KEN.CPI._T.YOY_PCH_PA_PT.M?startPeriod=2024-01" \
+            "https://api.imf.org/external/sdmx/2.1/data/CPI/KEN.CPI._T.IX.M?startPeriod=2024-01" \
+            "https://dataservices.imf.org/REST/SDMX_JSON.svc/CompactData/IFS/M.KE.PCPI_IX" \
+            "https://www.statistics.knbs.or.ke/nada/index.php/catalog" ; do
+            code=$(curl -sSL -A "$UA" -o out.txt -w "%{http_code} %{size_download} %{content_type}" "$u" || echo fail)
+            echo "== $u -> $code"
+            head -c 1500 out.txt | tr -s '\n' ' ' ; echo
+          done
