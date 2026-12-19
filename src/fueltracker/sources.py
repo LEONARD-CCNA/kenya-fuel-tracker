@@ -10,6 +10,8 @@ monthly CPI. The Central Bank's own inflation page sits behind a bot check, whic
 from __future__ import annotations
 
 import re
+import time
+import urllib.error
 import urllib.request
 import urllib.robotparser
 import xml.etree.ElementTree as ET
@@ -35,13 +37,31 @@ class SourceError(Exception):
     """A source couldn't be read, or what it sent doesn't look right. Nothing is saved when this happens."""
 
 
-def fetch(url: str, timeout: int = 90) -> bytes:
+RETRY_WAITS = (60, 300)  # seconds before the second and third tries
+
+
+def fetch(url: str, timeout: int = 90, waits: tuple[int, ...] = RETRY_WAITS, sleep=time.sleep) -> bytes:
+    """Fetches a URL, trying again after a pause if the server is busy or turns the request away for a while.
+
+    EPRA's firewall sometimes answers 403 to a visit that works a few minutes later. Waiting and asking again is
+    the polite fix; the request is never disguised as something it isn't.
+    """
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept-Encoding": "identity"})
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
-            return resp.read()
-    except Exception as err:  # urllib raises several kinds; the message says enough
-        raise SourceError(f"couldn't fetch {url}: {err}") from err
+    last = None
+    for attempt in range(len(waits) + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.read()
+        except urllib.error.HTTPError as err:
+            last = err
+            if err.code not in (403, 429, 500, 502, 503, 504):
+                break
+        except (urllib.error.URLError, TimeoutError, OSError) as err:
+            last = err
+        if attempt < len(waits):
+            print(f"  {url}: {last}; trying again in {waits[attempt]} s")
+            sleep(waits[attempt])
+    raise SourceError(f"couldn't fetch {url}: {last}")
 
 
 def allowed(url: str) -> bool:
@@ -49,7 +69,7 @@ def allowed(url: str) -> bool:
     root = re.match(r"https?://[^/]+", url).group(0)
     rp = urllib.robotparser.RobotFileParser()
     try:
-        rp.parse(fetch(root + "/robots.txt", timeout=30).decode("utf-8", "replace").splitlines())
+        rp.parse(fetch(root + "/robots.txt", timeout=30, waits=()).decode("utf-8", "replace").splitlines())
     except SourceError:
         return True
     return rp.can_fetch(USER_AGENT, url)
