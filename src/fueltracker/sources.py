@@ -10,6 +10,7 @@ monthly CPI. The Central Bank's own inflation page sits behind a bot check, whic
 from __future__ import annotations
 
 import re
+import string
 import time
 import urllib.error
 import urllib.request
@@ -158,6 +159,12 @@ def _date(text: str) -> date:
     raise SourceError(f"'{text}' isn't a date")
 
 
+def town_name(raw: str) -> str:
+    """One spelling per town whatever the case on the page: "MOI'S  BRIDGE" and "Moi's Bridge" both become
+    "Moi's Bridge" (str.title would give "Moi'S Bridge")."""
+    return string.capwords(re.sub(r"\s+", " ", raw).strip())
+
+
 def parse_epra(html: str) -> list[PumpPrice]:
     reader = _TableReader()
     reader.feed(html)
@@ -169,7 +176,7 @@ def parse_epra(html: str) -> list[PumpPrice]:
     for row in reader.rows:
         if len(row) < 6:
             raise SourceError(f"a row has {len(row)} cells, expected 6: {row}")
-        start, end, town = _date(row[0]), _date(row[1]), re.sub(r"\s+", " ", row[2]).strip().title()
+        start, end, town = _date(row[0]), _date(row[1]), town_name(row[2])
         out.append(PumpPrice(start, end, town, _price(row[3]), _price(row[4]), _price(row[5])))
     if not out:
         raise SourceError("EPRA's table is empty")

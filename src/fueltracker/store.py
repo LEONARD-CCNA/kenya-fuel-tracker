@@ -12,7 +12,7 @@ from dataclasses import dataclass, field
 from datetime import date, timedelta
 from pathlib import Path
 
-from .sources import CPI_SERIES, PumpPrice
+from .sources import CPI_SERIES, PumpPrice, town_name
 
 PRICE_COLUMNS = ["start", "end", "town", "petrol", "diesel", "kerosene"]
 CPI_COLUMNS = ["month", *CPI_SERIES]
@@ -31,7 +31,7 @@ def read_prices(path: Path) -> dict[tuple[date, str], PumpPrice]:
     with path.open(newline="", encoding="utf-8") as f:
         for r in csv.DictReader(f):
             num = lambda k: float(r[k]) if r[k] else None  # noqa: E731
-            p = PumpPrice(date.fromisoformat(r["start"]), date.fromisoformat(r["end"]), r["town"],
+            p = PumpPrice(date.fromisoformat(r["start"]), date.fromisoformat(r["end"]), town_name(r["town"]),
                           num("petrol"), num("diesel"), num("kerosene"))
             out[(p.start, p.town)] = p
     return out

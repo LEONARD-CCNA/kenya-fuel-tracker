@@ -30,6 +30,7 @@ def test_a_changed_page_is_refused_rather_than_misread(fixtures):
 def test_town_names_are_tidied(fixtures):
     html = (fixtures / "epra_pump_prices.html").read_text().replace(">Garsen ", ">  GARSEN \n")
     assert parse_epra(html)[0].town == "Garsen"
+    assert sources.town_name("MOI'S  BRIDGE") == sources.town_name("Moi's Bridge") == "Moi's Bridge"
 
 
 def test_reads_imf_sdmx(fixtures):
