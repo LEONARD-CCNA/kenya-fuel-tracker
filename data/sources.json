@@ -1,0 +1,14 @@
+{
+  "imf_cpi": {
+    "fetched": "2026-12-19T12:40:51+00:00",
+    "latest_month": "2026-09",
+    "series": {
+      "cpi_index": "KEN.CPI._T.IX.M",
+      "food_inflation": "KEN.CPI.CP01.YOY_PCH_PA_PT.M",
+      "housing_inflation": "KEN.CPI.CP04.YOY_PCH_PA_PT.M",
+      "inflation": "KEN.CPI._T.YOY_PCH_PA_PT.M",
+      "transport_inflation": "KEN.CPI.CP07.YOY_PCH_PA_PT.M"
+    },
+    "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.STA,CPI/"
+  }
+}
