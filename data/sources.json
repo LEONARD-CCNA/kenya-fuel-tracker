@@ -6,7 +6,7 @@
     "url": "https://www.epra.go.ke/pump-prices"
   },
   "imf_cpi": {
-    "fetched": "2026-12-19T12:43:13+00:00",
+    "fetched": "2026-12-19T12:48:53+00:00",
     "latest_month": "2026-09",
     "series": {
       "cpi_index": "KEN.CPI._T.IX.M",
