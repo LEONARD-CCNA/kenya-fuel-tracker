@@ -1,0 +1,53 @@
+name: update
+
+# EPRA announces new pump prices on the 14th, usually in the evening, for the 30 days from the 15th.
+# Checking on the 15th and the 16th catches a late announcement; the 1st picks up new consumer price figures.
+on:
+  schedule:
+    - cron: "17 4 15,16 * *"
+    - cron: "17 4 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: pip install -e .
+      - name: Fetch, check and merge
+        id: fetch
+        run: |
+          set +e
+          python -m fueltracker update
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+      - name: Commit what changed
+        run: |
+          git add data docs
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "fuel-tracker bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          {
+            echo "Data update $(date -u +%Y-%m-%d)"
+            echo
+            cat .update-summary 2>/dev/null || echo "Refreshed source details."
+          } > /tmp/message
+          git commit -q -F /tmp/message
+          git push
+      - name: Fail if a source couldn't be read
+        if: steps.fetch.outputs.code != '0'
+        run: |
+          echo "::error::A source failed; see the 'Fetch, check and merge' step. Whatever did work was saved."
+          exit 1
