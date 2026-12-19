@@ -9,7 +9,7 @@ from __future__ import annotations
 import csv
 import io
 from dataclasses import dataclass, field
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 from .sources import CPI_SERIES, PumpPrice
@@ -84,17 +84,26 @@ class Changes:
     def summary(self) -> list[str]:
         lines = []
         periods = sorted({(p.start, p.end) for p in self.added})
-        for start, end in periods:
-            n = sum(1 for p in self.added if p.start == start)
-            lines.append(f"Added pump prices for {n} towns, {start.day} {start:%b %Y} to {end.day} {end:%b %Y}.")
+        if len(periods) > 3:
+            first, last = periods[0], periods[-1]
+            lines.append(f"Added {len(self.added):,} pump prices for {len(periods)} periods, "
+                         f"{first[0].day} {first[0]:%b %Y} to {last[1].day} {last[1]:%b %Y}.")
+        else:
+            for start, end in periods:
+                n = sum(1 for p in self.added if p.start == start)
+                lines.append(f"Added pump prices for {n} towns, {start.day} {start:%b %Y} to {end.day} {end:%b %Y}.")
         if self.corrected:
             towns = sorted({after.town for _, after in self.corrected})
             lines.append(f"EPRA corrected {len(self.corrected)} earlier prices ({', '.join(towns[:5])}"
                          f"{' and others' if len(towns) > 5 else ''}).")
         if self.months_added:
-            lines.append(f"Added consumer prices for {', '.join(self.months_added)}.")
+            m = self.months_added
+            lines.append(f"Added consumer prices for {', '.join(m)}." if len(m) <= 4
+                         else f"Added consumer prices for {len(m)} months, {m[0]} to {m[-1]}.")
         if self.months_revised:
-            lines.append(f"The IMF revised consumer prices for {', '.join(self.months_revised)}.")
+            m = self.months_revised
+            lines.append(f"The IMF revised consumer prices for {', '.join(m)}." if len(m) <= 6
+                         else f"The IMF revised consumer prices for {len(m)} months, {m[0]} to {m[-1]}.")
         return lines
 
 
@@ -155,9 +164,24 @@ def check_prices(prices: dict[tuple[date, str], PumpPrice]) -> list[str]:
             x, y = getattr(a, name), getattr(b, name)
             if x and y and abs(y - x) > 60:
                 problems.append(f"Nairobi {name} moved from {x} to {y} between {a.start} and {b.start}")
-        if b.start < a.end:
-            problems.append(f"periods overlap: {a.start} to {a.end} and {b.start}")
+        # A period that starts before the previous one ends is a mid-period revision (EPRA reissued prices on
+        # 16 April 2026, a day after the April list). That's allowed; see effective_periods.
     return problems
+
+
+def effective_periods(prices: dict[tuple[date, str], PumpPrice]) -> list[tuple[date, date, date]]:
+    """(start, announced end, last day actually in force) for every period, oldest first.
+
+    A period is in force until the next one starts. That's usually its announced end, but a revision cuts it short
+    and a late review stretches it (the period announced for 15 April to 14 May 2026 was replaced the next day, and
+    the following one only started on 19 May).
+    """
+    spans = sorted({(p.start, p.end) for p in prices.values()})
+    out = []
+    for i, (start, end) in enumerate(spans):
+        last = spans[i + 1][0] - timedelta(days=1) if i + 1 < len(spans) else end
+        out.append((start, end, last))
+    return out
 
 
 def check_cpi(cpi: dict[str, dict[str, float]]) -> list[str]:

@@ -32,7 +32,8 @@ jobs:
           echo "code=$?" >> "$GITHUB_OUTPUT"
       - name: Commit what changed
         run: |
-          git add data docs
+          git add data
+          if [ -d docs ]; then git add docs; fi
           if git diff --cached --quiet; then
             echo "Nothing changed."
             exit 0

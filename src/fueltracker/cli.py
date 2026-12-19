@@ -32,27 +32,30 @@ def update(today: date | None = None, root: Path = ROOT) -> int:
 
     try:
         fresh = sources.fetch_epra()
-        prices = store.merge_prices(store.read_prices(data / "pump_prices.csv"), fresh, changes)
+        found = store.Changes()
+        prices = store.merge_prices(store.read_prices(data / "pump_prices.csv"), fresh, found)
         problems = store.check_prices(prices)
         if problems:
             raise store.CheckFailed("EPRA data failed its checks:\n  " + "\n  ".join(problems[:20]))
         (data / "pump_prices.csv").write_text(store.prices_csv(prices), encoding="utf-8")
+        changes.added, changes.corrected = found.added, found.corrected
         meta["epra"] = {"url": sources.EPRA_URL, "fetched": now, "rows_on_page": len(fresh),
                         "periods_on_page": len({p.start for p in fresh})}
-        print(f"EPRA: {len(fresh)} rows read, {len(changes.added)} new, {len(changes.corrected)} corrected")
+        print(f"EPRA: {len(fresh)} rows read, {len(found.added)} new, {len(found.corrected)} corrected")
     except (sources.SourceError, store.CheckFailed) as err:
         failed.append(f"EPRA: {err}")
 
     try:
-        before = len(changes.months_added)
-        cpi = store.merge_cpi(store.read_cpi(data / "cpi.csv"), sources.fetch_cpi(), changes)
+        found = store.Changes()
+        cpi = store.merge_cpi(store.read_cpi(data / "cpi.csv"), sources.fetch_cpi(), found)
         problems = store.check_cpi(cpi)
         if problems:
             raise store.CheckFailed("CPI data failed its checks:\n  " + "\n  ".join(problems[:20]))
         (data / "cpi.csv").write_text(store.cpi_csv(cpi), encoding="utf-8")
+        changes.months_added, changes.months_revised = found.months_added, found.months_revised
         meta["imf_cpi"] = {"url": sources.IMF_URL.split("{")[0], "series": sources.CPI_SERIES, "fetched": now,
                            "latest_month": max(cpi)}
-        print(f"IMF: {len(cpi)} months, {len(changes.months_added) - before} new")
+        print(f"IMF: {len(cpi)} months, {len(found.months_added)} new, {len(found.months_revised)} revised")
     except (sources.SourceError, store.CheckFailed) as err:
         failed.append(f"IMF: {err}")
 
