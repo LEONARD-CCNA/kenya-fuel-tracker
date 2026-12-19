@@ -1,0 +1,34 @@
+name: probe
+on: [push, workflow_dispatch]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Look at the sources
+        run: |
+          UA="Mozilla/5.0 (X11; Linux x86_64) kenya-fuel-tracker/1.0"
+          curl -sSL -A "$UA" -o epra.html -w "epra %{http_code} %{size_download}\n" https://www.epra.go.ke/pump-prices || true
+          curl -sSL -A "$UA" -o cbk.html -w "cbk %{http_code} %{size_download}\n" https://www.centralbank.go.ke/inflation-rates/ || true
+          curl -sSL -A "$UA" -o mei.html -w "mei %{http_code} %{size_download}\n" https://www.centralbank.go.ke/monthly-economic-indicators/ || true
+          python3 - <<'PY'
+          import re
+          e = open("epra.html", encoding="utf-8", errors="replace").read()
+          print("EPRA len", len(e))
+          i = e.find("Nairobi")
+          print("EPRA first Nairobi context:\n", e[max(0, i-2500):i+800])
+          print("EPRA table tags:", len(re.findall(r"<table", e)), "tr:", len(re.findall(r"<tr", e)))
+          print("EPRA pager:", re.findall(r'href="[^"]*page=[^"]*"', e)[:10])
+          print("EPRA selects:", re.findall(r'<select[^>]*>', e)[:10])
+          j = e.rfind("Nairobi")
+          print("EPRA last Nairobi context:\n", e[j-1500:j+300])
+          c = open("cbk.html", encoding="utf-8", errors="replace").read()
+          print("CBK len", len(c))
+          k = c.find("Annual Average Inflation")
+          print("CBK table context:\n", c[max(0,k-3000):k+3000])
+          print("CBK scripts:", re.findall(r'<script[^>]*src="([^"]+)"', c))
+          inl = [s for s in re.findall(r"<script[^>]*>(.*?)</script>", c, re.S) if "nflation" in s or "ajax" in s.lower()]
+          for s in inl[:4]: print("CBK inline script:\n", s[:2500])
+          mm = open("mei.html", encoding="utf-8", errors="replace").read()
+          print("MEI len", len(mm))
+          print("MEI pdf links:", re.findall(r'href="([^"]*monthly_economic_indicators[^"]*\.pdf)"', mm)[:20])
+          PY
