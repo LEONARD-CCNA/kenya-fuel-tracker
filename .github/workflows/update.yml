@@ -1,12 +1,16 @@
 name: update
 
-# EPRA announces new pump prices on the 14th, usually in the evening, for the 30 days from the 15th.
-# Checking on the 15th and the 16th catches a late announcement; the 1st picks up new consumer price figures.
+# Runs daily, but only visits a source when something is due: EPRA from the 15th until the new price list
+# appears, the IMF on the 1st, and both on Mondays to catch corrections. Most days it makes no requests at all.
 on:
   schedule:
-    - cron: "17 4 15,16 * *"
-    - cron: "17 4 1 * *"
+    - cron: "17 4 * * *"
   workflow_dispatch:
+    inputs:
+      force:
+        description: "Fetch every source now, due or not"
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -28,7 +32,7 @@ jobs:
         id: fetch
         run: |
           set +e
-          python -m fueltracker update
+          python -m fueltracker update ${{ (github.event_name == 'workflow_dispatch' && inputs.force) && '--force' || '' }}
           echo "code=$?" >> "$GITHUB_OUTPUT"
       - name: Commit what changed
         run: |
@@ -50,5 +54,5 @@ jobs:
       - name: Fail if a source couldn't be read
         if: steps.fetch.outputs.code != '0'
         run: |
-          echo "::error::A source failed; see the 'Fetch, check and merge' step. Whatever did work was saved."
+          echo "::error::A source failed and its data is now overdue (or failed its checks); see the 'Fetch, check and merge' step."
           exit 1

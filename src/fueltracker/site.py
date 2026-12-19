@@ -159,7 +159,7 @@ def render(prices, cpi, meta) -> str:
         for p in reversed(ps) if "Nairobi" in p.prices)
 
     revised = [p for p in ps if p.revised]
-    fetched = meta.get("epra", {}).get("fetched", "")
+    fetched = meta.get("epra", {}).get("updated") or meta.get("epra", {}).get("fetched", "")
     fetched_txt = d(datetime.fromisoformat(fetched).date()) if fetched else "–"
     n_rows = len(prices)
 
@@ -349,7 +349,7 @@ PAGE = """<!DOCTYPE html>
 <header>
   <h1>What fuel costs in Kenya</h1>
   <p>The maximum pump prices EPRA sets for every town each month, alongside the consumer price index. Collected automatically from the sources and checked before anything is published.</p>
-  <p class="sub">Prices updated {fetched}.</p>
+  <p class="sub">Prices last updated {fetched}.</p>
 </header>
 
 <section aria-labelledby="now">

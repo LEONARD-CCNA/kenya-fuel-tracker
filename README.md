@@ -19,12 +19,14 @@ The Central Bank of Kenya's inflation page sits behind a bot check, and KNBS's o
 
 ## How it updates
 
-[`.github/workflows/update.yml`](.github/workflows/update.yml) runs on the 15th and 16th of every month, after EPRA's announcement, and on the 1st for new consumer price figures. Each run:
+[`.github/workflows/update.yml`](.github/workflows/update.yml) runs every day, but only visits a source when something is due: EPRA from the 15th until the new price list appears, the IMF on the 1st, and both on Mondays to catch corrections. Most days it makes no requests at all. Each visit:
 
-1. **Fetches** both sources. It reads EPRA's `robots.txt` first, identifies itself honestly in its User-Agent, and makes one request per page. If a server turns it away (EPRA's firewall sometimes answers 403 to a visit that works minutes later), it waits a minute, then five, and tries again. It never disguises itself to get through.
+1. **Fetches** the source. It reads EPRA's `robots.txt` first, identifies itself honestly in its User-Agent, and makes one request per page. If a server turns it away, it waits a minute, then five, and tries again. It never disguises itself to get through. EPRA's firewall turns away some of GitHub's servers and not others, so a refused day is simply tried again the next.
 2. **Merges** what it read with what's already in `data/`: new rows are added, and changed ones are kept as corrections.
 3. **Checks** the result before writing anything: prices between KES 50 and 500, Nairobi and at least 20 towns in every period, no implausible jumps in Nairobi, consumer prices with no missing months. If a check fails, that source's data isn't saved.
-4. **Logs** what changed in [`data/updates.md`](data/updates.md), rebuilds the dashboard in `docs/`, and commits. If one source failed, the other is still saved and the run is marked as failed so it's noticed.
+4. **Logs** what changed in [`data/updates.md`](data/updates.md), rebuilds the dashboard in `docs/`, and commits, but only when something changed.
+
+A run is marked as failed only when it matters: when data fails its checks, or when a source can't be read and its data is overdue (EPRA's list three days after the 15th, or consumer prices more than five months behind). One refused visit doesn't raise an alarm.
 
 ### Revisions and late reviews
 
@@ -36,7 +38,8 @@ Pricing periods don't always run from the 15th to the 14th. In April 2026 EPRA a
 
 ```bash
 pip install -e .
-python -m fueltracker update   # fetch, check, merge, log and rebuild the dashboard
+python -m fueltracker update   # fetch what's due, check, merge, log and rebuild the dashboard
+python -m fueltracker update --force   # fetch every source now
 python -m fueltracker check    # run the checks on data/ without fetching
 python -m fueltracker build    # rebuild docs/ from data/
 ```
@@ -65,13 +68,14 @@ src/fueltracker/
 
 ## Tests
 
-`pytest` runs 18 tests on saved copies of each source's format, with no network:
+`pytest` runs 21 tests on saved copies of each source's format, with no network:
 
 - reading EPRA's table and the IMF's XML, and refusing a page whose columns, dates or prices have changed
 - polite fetching: waiting and retrying after a 403, giving up after three tries, not retrying a 404, an honest User-Agent, and obeying `robots.txt`
 - merging: new rows added, old rows kept when the page drops them, corrections and CPI revisions recorded
 - the checks: prices out of range, implausible jumps, a period without Nairobi, too few towns, gaps in consumer prices
 - revisions and late reviews: the periods in force when a list is replaced the next day and when a review comes late
+- when a source is due and when it's overdue, no requests when nothing is due, and an alarm only once data is overdue
 - a whole update with one source failing, data that fails its checks never saved, and a page that escapes what it reads
 
 CI runs them on Python 3.11, 3.12 and 3.13, runs the checks on the data in the repository, and checks the published page matches the data.
