@@ -1,0 +1,3221 @@
+{
+ "currency": "KES",
+ "unit": "litre",
+ "source": "EPRA maximum pump prices",
+ "period": {
+  "start": "2026-12-15",
+  "end": "2027-01-14"
+ },
+ "previous_period": {
+  "start": "2026-11-15",
+  "end": "2026-12-14"
+ },
+ "towns": {
+  "Ahero": {
+   "petrol": {
+    "price": 223.51,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.71,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.28,
+    "change": -24.55
+   }
+  },
+  "Alale": {
+   "petrol": {
+    "price": 226.4,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 227.6,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 198.17,
+    "change": -24.56
+   }
+  },
+  "Archers Post": {
+   "petrol": {
+    "price": 227.6,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 228.8,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 199.38,
+    "change": -24.55
+   }
+  },
+  "Arror": {
+   "petrol": {
+    "price": 224.7,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.89,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.46,
+    "change": -24.56
+   }
+  },
+  "Asembo": {
+   "petrol": {
+    "price": 223.29,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.49,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.07,
+    "change": -24.55
+   }
+  },
+  "Asilong": {
+   "petrol": {
+    "price": 225.19,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.39,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.97,
+    "change": -24.55
+   }
+  },
+  "Awasi": {
+   "petrol": {
+    "price": 223.11,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.31,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 194.88,
+    "change": -24.55
+   }
+  },
+  "Barwessa": {
+   "petrol": {
+    "price": 224.92,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.12,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.7,
+    "change": -24.55
+   }
+  },
+  "Bomet": {
+   "petrol": {
+    "price": 224.97,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.15,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.73,
+    "change": -24.55
+   }
+  },
+  "Bondo": {
+   "petrol": {
+    "price": 223.51,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.71,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.28,
+    "change": -24.55
+   }
+  },
+  "Bungoma": {
+   "petrol": {
+    "price": 224.4,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.6,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.17,
+    "change": -24.56
+   }
+  },
+  "Burgich": {
+   "petrol": {
+    "price": 225.78,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.98,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 197.55,
+    "change": -24.55
+   }
+  },
+  "Burnt Forest": {
+   "petrol": {
+    "price": 223.1,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.29,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 194.86,
+    "change": -24.55
+   }
+  },
+  "Busia": {
+   "petrol": {
+    "price": 224.57,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.77,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.33,
+    "change": -24.56
+   }
+  },
+  "Bute": {
+   "petrol": {
+    "price": 236.62,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 237.42,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 207.9,
+    "change": -24.62
+   }
+  },
+  "Chebara": {
+   "petrol": {
+    "price": 223.8,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.0,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.57,
+    "change": -24.56
+   }
+  },
+  "Chepareria": {
+   "petrol": {
+    "price": 225.12,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.31,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.88,
+    "change": -24.55
+   }
+  },
+  "Chepkorniswo": {
+   "petrol": {
+    "price": 224.84,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.04,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.61,
+    "change": -24.55
+   }
+  },
+  "Cheptulu": {
+   "petrol": {
+    "price": 223.86,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.05,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.63,
+    "change": -24.56
+   }
+  },
+  "Chuka": {
+   "petrol": {
+    "price": 226.25,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 227.05,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 197.53,
+    "change": -24.63
+   }
+  },
+  "Chwele": {
+   "petrol": {
+    "price": 224.84,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.04,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.6,
+    "change": -24.56
+   }
+  },
+  "Dadaab": {
+   "petrol": {
+    "price": 232.56,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 233.36,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 203.84,
+    "change": -24.62
+   }
+  },
+  "Doldo": {
+   "petrol": {
+    "price": 227.96,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 228.76,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 199.24,
+    "change": -24.62
+   }
+  },
+  "Eldama Ravine": {
+   "petrol": {
+    "price": 224.51,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.7,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.28,
+    "change": -24.55
+   }
+  },
+  "Eldas": {
+   "petrol": {
+    "price": 241.39,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 242.18,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 212.66,
+    "change": -24.63
+   }
+  },
+  "Eldoret": {
+   "petrol": {
+    "price": 223.51,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.71,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.29,
+    "change": -24.54
+   }
+  },
+  "Elwak": {
+   "petrol": {
+    "price": 240.87,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 241.66,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 212.14,
+    "change": -24.63
+   }
+  },
+  "Embu": {
+   "petrol": {
+    "price": 225.4,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.2,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.68,
+    "change": -24.62
+   }
+  },
+  "Endebes": {
+   "petrol": {
+    "price": 224.61,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.81,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.39,
+    "change": -24.55
+   }
+  },
+  "Engineer": {
+   "petrol": {
+    "price": 225.24,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.03,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.51,
+    "change": -24.62
+   }
+  },
+  "Etago": {
+   "petrol": {
+    "price": 225.51,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.69,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 197.27,
+    "change": -24.55
+   }
+  },
+  "Funyula": {
+   "petrol": {
+    "price": 224.34,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.53,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.11,
+    "change": -24.56
+   }
+  },
+  "Garissa": {
+   "petrol": {
+    "price": 230.33,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 231.13,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 201.61,
+    "change": -24.63
+   }
+  },
+  "Garsen": {
+   "petrol": {
+    "price": 224.26,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.05,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.54,
+    "change": -24.63
+   }
+  },
+  "Gilgil": {
+   "petrol": {
+    "price": 222.33,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 223.53,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 194.11,
+    "change": -24.55
+   }
+  },
+  "Habaswein": {
+   "petrol": {
+    "price": 234.66,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 235.46,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 205.94,
+    "change": -24.63
+   }
+  },
+  "Hadado": {
+   "petrol": {
+    "price": 234.35,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 235.15,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 205.63,
+    "change": -24.63
+   }
+  },
+  "Harambee": {
+   "petrol": {
+    "price": 223.24,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.43,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.0,
+    "change": -24.55
+   }
+  },
+  "Hola": {
+   "petrol": {
+    "price": 226.24,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 227.04,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 197.52,
+    "change": -24.62
+   }
+  },
+  "Homabay": {
+   "petrol": {
+    "price": 224.48,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.68,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.26,
+    "change": -24.55
+   }
+  },
+  "Ikonge": {
+   "petrol": {
+    "price": 223.76,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.95,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.52,
+    "change": -24.56
+   }
+  },
+  "Isebania": {
+   "petrol": {
+    "price": 226.32,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 227.51,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 198.08,
+    "change": -24.56
+   }
+  },
+  "Isiolo": {
+   "petrol": {
+    "price": 228.38,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 229.17,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 199.65,
+    "change": -24.62
+   }
+  },
+  "Iten": {
+   "petrol": {
+    "price": 223.51,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.71,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.29,
+    "change": -24.54
+   }
+  },
+  "Kabarnet": {
+   "petrol": {
+    "price": 224.35,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.55,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.13,
+    "change": -24.55
+   }
+  },
+  "Kabartonjo": {
+   "petrol": {
+    "price": 224.51,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.7,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.28,
+    "change": -24.55
+   }
+  },
+  "Kabiyet": {
+   "petrol": {
+    "price": 223.17,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.37,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 194.95,
+    "change": -24.55
+   }
+  },
+  "Kacheliba": {
+   "petrol": {
+    "price": 225.42,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.62,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 197.2,
+    "change": -24.55
+   }
+  },
+  "Kachibora": {
+   "petrol": {
+    "price": 223.8,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.0,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.57,
+    "change": -24.56
+   }
+  },
+  "Kaibichbich": {
+   "petrol": {
+    "price": 224.76,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.95,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.53,
+    "change": -24.55
+   }
+  },
+  "Kaiboi": {
+   "petrol": {
+    "price": 223.26,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.46,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.03,
+    "change": -24.56
+   }
+  },
+  "Kainuk": {
+   "petrol": {
+    "price": 226.51,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 227.7,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 198.28,
+    "change": -24.55
+   }
+  },
+  "Kajiado": {
+   "petrol": {
+    "price": 224.3,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.1,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.57,
+    "change": -24.63
+   }
+  },
+  "Kakamega": {
+   "petrol": {
+    "price": 223.25,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.45,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.02,
+    "change": -24.55
+   }
+  },
+  "Kakuma": {
+   "petrol": {
+    "price": 232.46,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 233.66,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 204.23,
+    "change": -24.56
+   }
+  },
+  "Kalacha": {
+   "petrol": {
+    "price": 236.46,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 237.26,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 207.73,
+    "change": -24.63
+   }
+  },
+  "Kalemngorok": {
+   "petrol": {
+    "price": 227.26,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 228.45,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 199.02,
+    "change": -24.56
+   }
+  },
+  "Kalokol": {
+   "petrol": {
+    "price": 231.13,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 232.32,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 202.9,
+    "change": -24.55
+   }
+  },
+  "Kaloleni": {
+   "petrol": {
+    "price": 220.72,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 221.52,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 192.0,
+    "change": -24.63
+   }
+  },
+  "Kapcherop": {
+   "petrol": {
+    "price": 224.16,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.34,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.92,
+    "change": -24.56
+   }
+  },
+  "Kapedo": {
+   "petrol": {
+    "price": 227.72,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 228.91,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 199.49,
+    "change": -24.55
+   }
+  },
+  "Kapenguria": {
+   "petrol": {
+    "price": 224.78,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.97,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.55,
+    "change": -24.55
+   }
+  },
+  "Kapese": {
+   "petrol": {
+    "price": 228.24,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 229.43,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 200.01,
+    "change": -24.54
+   }
+  },
+  "Kaplamai": {
+   "petrol": {
+    "price": 223.84,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.03,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.61,
+    "change": -24.56
+   }
+  },
+  "Kapsabet": {
+   "petrol": {
+    "price": 223.2,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.39,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 194.97,
+    "change": -24.55
+   }
+  },
+  "Kapsowar": {
+   "petrol": {
+    "price": 223.98,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.18,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.76,
+    "change": -24.55
+   }
+  },
+  "Kaptarakwa": {
+   "petrol": {
+    "price": 223.49,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.69,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.25,
+    "change": -24.56
+   }
+  },
+  "Kaspokwony": {
+   "petrol": {
+    "price": 224.92,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.11,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.69,
+    "change": -24.56
+   }
+  },
+  "Kehancha": {
+   "petrol": {
+    "price": 226.46,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 227.66,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 198.23,
+    "change": -24.55
+   }
+  },
+  "Kericho": {
+   "petrol": {
+    "price": 223.98,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.18,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.76,
+    "change": -24.55
+   }
+  },
+  "Kerina": {
+   "petrol": {
+    "price": 224.79,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.99,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.57,
+    "change": -24.55
+   }
+  },
+  "Keringet": {
+   "petrol": {
+    "price": 224.32,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.52,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.1,
+    "change": -24.54
+   }
+  },
+  "Keroka": {
+   "petrol": {
+    "price": 224.61,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.8,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.38,
+    "change": -24.56
+   }
+  },
+  "Kerugoya": {
+   "petrol": {
+    "price": 225.28,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.07,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.55,
+    "change": -24.62
+   }
+  },
+  "Kesses": {
+   "petrol": {
+    "price": 223.51,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.71,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.29,
+    "change": -24.54
+   }
+  },
+  "Keumbu": {
+   "petrol": {
+    "price": 224.7,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.88,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.46,
+    "change": -24.55
+   }
+  },
+  "Kibish": {
+   "petrol": {
+    "price": 236.14,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 237.34,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 207.92,
+    "change": -24.55
+   }
+  },
+  "Kiganjo": {
+   "petrol": {
+    "price": 225.78,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.57,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 197.05,
+    "change": -24.62
+   }
+  },
+  "Kilgoris": {
+   "petrol": {
+    "price": 225.4,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.6,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 197.17,
+    "change": -24.55
+   }
+  },
+  "Kilifi": {
+   "petrol": {
+    "price": 221.62,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 222.42,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 192.9,
+    "change": -24.62
+   }
+  },
+  "Kimilili": {
+   "petrol": {
+    "price": 224.72,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.91,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.48,
+    "change": -24.55
+   }
+  },
+  "Kiminini": {
+   "petrol": {
+    "price": 224.05,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.25,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.83,
+    "change": -24.54
+   }
+  },
+  "Kimwarer": {
+   "petrol": {
+    "price": 223.68,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.87,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.45,
+    "change": -24.55
+   }
+  },
+  "Kipipiri": {
+   "petrol": {
+    "price": 222.75,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 223.95,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 194.52,
+    "change": -24.56
+   }
+  },
+  "Kiplombe": {
+   "petrol": {
+    "price": 223.51,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.71,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.29,
+    "change": -24.54
+   }
+  },
+  "Kipsaraman": {
+   "petrol": {
+    "price": 226.38,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 227.58,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 198.15,
+    "change": -24.56
+   }
+  },
+  "Kisii": {
+   "petrol": {
+    "price": 224.59,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.78,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.36,
+    "change": -24.55
+   }
+  },
+  "Kisumu": {
+   "petrol": {
+    "price": 223.51,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.71,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.28,
+    "change": -24.55
+   }
+  },
+  "Kitale": {
+   "petrol": {
+    "price": 223.76,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.96,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.53,
+    "change": -24.55
+   }
+  },
+  "Kitui": {
+   "petrol": {
+    "price": 226.09,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.88,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 197.36,
+    "change": -24.62
+   }
+  },
+  "Kiwawa": {
+   "petrol": {
+    "price": 226.4,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 227.6,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 198.17,
+    "change": -24.56
+   }
+  },
+  "Kobujoi": {
+   "petrol": {
+    "price": 223.93,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.12,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.7,
+    "change": -24.54
+   }
+  },
+  "Korr": {
+   "petrol": {
+    "price": 233.27,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 234.07,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 204.54,
+    "change": -24.64
+   }
+  },
+  "Kunyao": {
+   "petrol": {
+    "price": 225.86,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 227.06,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 197.63,
+    "change": -24.56
+   }
+  },
+  "Kwale": {
+   "petrol": {
+    "price": 221.16,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 221.96,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 192.45,
+    "change": -24.62
+   }
+  },
+  "Kwanza": {
+   "petrol": {
+    "price": 224.94,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.14,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.71,
+    "change": -24.56
+   }
+  },
+  "Laisamis": {
+   "petrol": {
+    "price": 231.75,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 232.55,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 203.03,
+    "change": -24.62
+   }
+  },
+  "Lamu": {
+   "petrol": {
+    "price": 225.79,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.58,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 197.07,
+    "change": -24.61
+   }
+  },
+  "Lamuria": {
+   "petrol": {
+    "price": 226.54,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 227.34,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 197.82,
+    "change": -24.63
+   }
+  },
+  "Liboi": {
+   "petrol": {
+    "price": 234.79,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 235.58,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 206.06,
+    "change": -24.63
+   }
+  },
+  "Likoni Mainland": {
+   "petrol": {
+    "price": 221.16,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 221.96,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 192.45,
+    "change": -24.62
+   }
+  },
+  "Lodosoit": {
+   "petrol": {
+    "price": 229.37,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 230.57,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 201.14,
+    "change": -24.56
+   }
+  },
+  "Lodwar": {
+   "petrol": {
+    "price": 229.9,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 231.1,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 201.67,
+    "change": -24.56
+   }
+  },
+  "Loima": {
+   "petrol": {
+    "price": 228.49,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 229.68,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 200.25,
+    "change": -24.56
+   }
+  },
+  "Lokichar": {
+   "petrol": {
+    "price": 228.3,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 229.49,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 200.07,
+    "change": -24.55
+   }
+  },
+  "Lokichogio": {
+   "petrol": {
+    "price": 234.38,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 235.57,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 206.15,
+    "change": -24.55
+   }
+  },
+  "Lokiriama": {
+   "petrol": {
+    "price": 231.0,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 232.2,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 202.78,
+    "change": -24.55
+   }
+  },
+  "Lokitaung": {
+   "petrol": {
+    "price": 235.78,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 236.97,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 207.54,
+    "change": -24.55
+   }
+  },
+  "Lokori": {
+   "petrol": {
+    "price": 228.89,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 230.07,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 200.65,
+    "change": -24.55
+   }
+  },
+  "Lomut": {
+   "petrol": {
+    "price": 227.72,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 228.91,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 199.49,
+    "change": -24.55
+   }
+  },
+  "Londiani": {
+   "petrol": {
+    "price": 222.82,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.01,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 194.58,
+    "change": -24.55
+   }
+  },
+  "Loruk": {
+   "petrol": {
+    "price": 226.18,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 227.36,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 197.94,
+    "change": -24.56
+   }
+  },
+  "Loyangalani": {
+   "petrol": {
+    "price": 236.57,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 237.35,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 207.84,
+    "change": -24.62
+   }
+  },
+  "Lugari": {
+   "petrol": {
+    "price": 224.38,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.57,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.15,
+    "change": -24.55
+   }
+  },
+  "Lungalunga": {
+   "petrol": {
+    "price": 221.97,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 222.77,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 193.26,
+    "change": -24.62
+   }
+  },
+  "Machakos": {
+   "petrol": {
+    "price": 224.01,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.8,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.28,
+    "change": -24.63
+   }
+  },
+  "Magenche": {
+   "petrol": {
+    "price": 225.67,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.87,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 197.45,
+    "change": -24.54
+   }
+  },
+  "Magumu": {
+   "petrol": {
+    "price": 224.36,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.15,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.63,
+    "change": -24.63
+   }
+  },
+  "Mai Mahiu": {
+   "petrol": {
+    "price": 223.82,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.61,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.09,
+    "change": -24.63
+   }
+  },
+  "Maikona": {
+   "petrol": {
+    "price": 235.58,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 236.38,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 206.85,
+    "change": -24.64
+   }
+  },
+  "Makuyu": {
+   "petrol": {
+    "price": 224.09,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.88,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.36,
+    "change": -24.63
+   }
+  },
+  "Malaba": {
+   "petrol": {
+    "price": 225.05,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.24,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.82,
+    "change": -24.55
+   }
+  },
+  "Malava": {
+   "petrol": {
+    "price": 223.76,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.95,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.52,
+    "change": -24.56
+   }
+  },
+  "Malindi": {
+   "petrol": {
+    "price": 221.95,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 222.74,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 193.23,
+    "change": -24.63
+   }
+  },
+  "Mandera": {
+   "petrol": {
+    "price": 244.62,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 245.41,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 215.89,
+    "change": -24.63
+   }
+  },
+  "Maralal": {
+   "petrol": {
+    "price": 226.1,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 227.3,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 197.88,
+    "change": -24.55
+   }
+  },
+  "Marani": {
+   "petrol": {
+    "price": 224.21,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.41,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.99,
+    "change": -24.55
+   }
+  },
+  "Marereni": {
+   "petrol": {
+    "price": 223.01,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 223.81,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 194.29,
+    "change": -24.63
+   }
+  },
+  "Marich": {
+   "petrol": {
+    "price": 225.61,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.8,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 197.38,
+    "change": -24.56
+   }
+  },
+  "Marigat": {
+   "petrol": {
+    "price": 223.56,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.76,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.33,
+    "change": -24.56
+   }
+  },
+  "Marimanti": {
+   "petrol": {
+    "price": 227.33,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 228.13,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 198.61,
+    "change": -24.63
+   }
+  },
+  "Marsabit": {
+   "petrol": {
+    "price": 236.27,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 237.06,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 207.54,
+    "change": -24.63
+   }
+  },
+  "Matunda": {
+   "petrol": {
+    "price": 223.15,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.35,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 194.93,
+    "change": -24.55
+   }
+  },
+  "Matuu": {
+   "petrol": {
+    "price": 225.06,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.86,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.34,
+    "change": -24.63
+   }
+  },
+  "Maua": {
+   "petrol": {
+    "price": 229.34,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 230.13,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 200.61,
+    "change": -24.62
+   }
+  },
+  "Mbale": {
+   "petrol": {
+    "price": 223.51,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.71,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.28,
+    "change": -24.55
+   }
+  },
+  "Mbita": {
+   "petrol": {
+    "price": 224.46,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.66,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.24,
+    "change": -24.54
+   }
+  },
+  "Merille": {
+   "petrol": {
+    "price": 231.27,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 232.06,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 202.54,
+    "change": -24.63
+   }
+  },
+  "Merti": {
+   "petrol": {
+    "price": 232.22,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 233.02,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 203.5,
+    "change": -24.63
+   }
+  },
+  "Meru": {
+   "petrol": {
+    "price": 228.61,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 229.4,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 199.88,
+    "change": -24.63
+   }
+  },
+  "Migori": {
+   "petrol": {
+    "price": 225.86,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 227.05,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 197.63,
+    "change": -24.55
+   }
+  },
+  "Minjila": {
+   "petrol": {
+    "price": 224.11,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.91,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.39,
+    "change": -24.63
+   }
+  },
+  "Modogashe": {
+   "petrol": {
+    "price": 234.89,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 235.69,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 206.17,
+    "change": -24.63
+   }
+  },
+  "Mogotio": {
+   "petrol": {
+    "price": 222.31,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 223.51,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 194.09,
+    "change": -24.55
+   }
+  },
+  "Moi's Bridge": {
+   "petrol": {
+    "price": 223.28,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.47,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.05,
+    "change": -24.56
+   }
+  },
+  "Moiben": {
+   "petrol": {
+    "price": 223.2,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.39,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 194.97,
+    "change": -24.55
+   }
+  },
+  "Molo": {
+   "petrol": {
+    "price": 222.46,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 223.65,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 194.23,
+    "change": -24.55
+   }
+  },
+  "Mombasa": {
+   "petrol": {
+    "price": 220.81,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 221.61,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 192.09,
+    "change": -24.62
+   }
+  },
+  "Morpus": {
+   "petrol": {
+    "price": 225.03,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.22,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.8,
+    "change": -24.56
+   }
+  },
+  "Moyale": {
+   "petrol": {
+    "price": 238.81,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 239.6,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 210.08,
+    "change": -24.63
+   }
+  },
+  "Mpeketoni": {
+   "petrol": {
+    "price": 225.79,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.58,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 197.07,
+    "change": -24.61
+   }
+  },
+  "Mtito Andei": {
+   "petrol": {
+    "price": 227.55,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 228.34,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 198.82,
+    "change": -24.62
+   }
+  },
+  "Muhoroni": {
+   "petrol": {
+    "price": 223.54,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.73,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.31,
+    "change": -24.55
+   }
+  },
+  "Muhuru Bay": {
+   "petrol": {
+    "price": 226.09,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 227.28,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 197.86,
+    "change": -24.54
+   }
+  },
+  "Mumias": {
+   "petrol": {
+    "price": 223.69,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.89,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.46,
+    "change": -24.56
+   }
+  },
+  "Muranga": {
+   "petrol": {
+    "price": 224.46,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.26,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.74,
+    "change": -24.62
+   }
+  },
+  "Mutuobare": {
+   "petrol": {
+    "price": 226.27,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 227.07,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 197.55,
+    "change": -24.63
+   }
+  },
+  "Mwatate": {
+   "petrol": {
+    "price": 223.39,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.18,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 194.67,
+    "change": -24.62
+   }
+  },
+  "Mwingi": {
+   "petrol": {
+    "price": 226.72,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 227.5,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 197.99,
+    "change": -24.62
+   }
+  },
+  "Naiberi": {
+   "petrol": {
+    "price": 223.51,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.71,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.29,
+    "change": -24.54
+   }
+  },
+  "Nairobi": {
+   "petrol": {
+    "price": 223.96,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.76,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.24,
+    "change": -24.63
+   }
+  },
+  "Naivasha": {
+   "petrol": {
+    "price": 222.91,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.11,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 194.69,
+    "change": -24.55
+   }
+  },
+  "Nakalale": {
+   "petrol": {
+    "price": 234.25,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 235.44,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 206.02,
+    "change": -24.56
+   }
+  },
+  "Nakuru": {
+   "petrol": {
+    "price": 222.73,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 223.93,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 194.51,
+    "change": -24.55
+   }
+  },
+  "Namanga": {
+   "petrol": {
+    "price": 226.11,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.9,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 197.38,
+    "change": -24.63
+   }
+  },
+  "Nambale": {
+   "petrol": {
+    "price": 224.57,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.77,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.33,
+    "change": -24.56
+   }
+  },
+  "Nandi Hills": {
+   "petrol": {
+    "price": 223.49,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.69,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.25,
+    "change": -24.56
+   }
+  },
+  "Nanyuki": {
+   "petrol": {
+    "price": 226.74,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 227.53,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 198.01,
+    "change": -24.62
+   }
+  },
+  "Narok": {
+   "petrol": {
+    "price": 225.86,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.65,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 197.13,
+    "change": -24.63
+   }
+  },
+  "Ndaragwa": {
+   "petrol": {
+    "price": 223.29,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.49,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.06,
+    "change": -24.56
+   }
+  },
+  "Ndhiwa": {
+   "petrol": {
+    "price": 225.02,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.22,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.8,
+    "change": -24.55
+   }
+  },
+  "Njambini": {
+   "petrol": {
+    "price": 224.9,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.7,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.17,
+    "change": -24.63
+   }
+  },
+  "Nkubu": {
+   "petrol": {
+    "price": 228.29,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 229.09,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 199.57,
+    "change": -24.63
+   }
+  },
+  "North Horr": {
+   "petrol": {
+    "price": 237.81,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 238.61,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 209.09,
+    "change": -24.62
+   }
+  },
+  "Ntimaru": {
+   "petrol": {
+    "price": 226.96,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 228.15,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 198.73,
+    "change": -24.55
+   }
+  },
+  "Nyahururu": {
+   "petrol": {
+    "price": 222.8,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 223.98,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 194.56,
+    "change": -24.56
+   }
+  },
+  "Nyamira": {
+   "petrol": {
+    "price": 224.09,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.28,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.86,
+    "change": -24.55
+   }
+  },
+  "Nyangusu": {
+   "petrol": {
+    "price": 225.26,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.45,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 197.02,
+    "change": -24.55
+   }
+  },
+  "Nyansiongo": {
+   "petrol": {
+    "price": 224.4,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.59,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.17,
+    "change": -24.55
+   }
+  },
+  "Nyeri": {
+   "petrol": {
+    "price": 225.84,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.63,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 197.11,
+    "change": -24.63
+   }
+  },
+  "O'lessos": {
+   "petrol": {
+    "price": 223.28,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.47,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.05,
+    "change": -24.56
+   }
+  },
+  "Ogembo": {
+   "petrol": {
+    "price": 224.84,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.04,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.6,
+    "change": -24.56
+   }
+  },
+  "Oldonyiro": {
+   "petrol": {
+    "price": 227.42,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 228.22,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 198.7,
+    "change": -24.62
+   }
+  },
+  "Olenguruone": {
+   "petrol": {
+    "price": 223.58,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.78,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.35,
+    "change": -24.56
+   }
+  },
+  "Olkalou": {
+   "petrol": {
+    "price": 222.33,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 223.53,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 194.11,
+    "change": -24.55
+   }
+  },
+  "Orolwo": {
+   "petrol": {
+    "price": 225.26,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.46,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 197.02,
+    "change": -24.56
+   }
+  },
+  "Ortum": {
+   "petrol": {
+    "price": 225.73,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.93,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 197.51,
+    "change": -24.55
+   }
+  },
+  "Oyugis": {
+   "petrol": {
+    "price": 224.11,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.3,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.88,
+    "change": -24.56
+   }
+  },
+  "Port Bunyala": {
+   "petrol": {
+    "price": 224.63,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.82,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.4,
+    "change": -24.56
+   }
+  },
+  "Rangwe": {
+   "petrol": {
+    "price": 224.57,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.77,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.33,
+    "change": -24.56
+   }
+  },
+  "Rodi Kopany": {
+   "petrol": {
+    "price": 224.59,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.78,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.36,
+    "change": -24.55
+   }
+  },
+  "Rongo": {
+   "petrol": {
+    "price": 224.99,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.18,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.75,
+    "change": -24.55
+   }
+  },
+  "Rumuruti": {
+   "petrol": {
+    "price": 223.67,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.87,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.44,
+    "change": -24.56
+   }
+  },
+  "Saboti": {
+   "petrol": {
+    "price": 224.09,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.29,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.86,
+    "change": -24.56
+   }
+  },
+  "Sagana": {
+   "petrol": {
+    "price": 224.82,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.61,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.1,
+    "change": -24.62
+   }
+  },
+  "Sambalat": {
+   "petrol": {
+    "price": 225.26,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.46,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 197.02,
+    "change": -24.56
+   }
+  },
+  "Samburu": {
+   "petrol": {
+    "price": 220.95,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 221.75,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 192.23,
+    "change": -24.62
+   }
+  },
+  "Sebit": {
+   "petrol": {
+    "price": 225.17,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.37,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.95,
+    "change": -24.55
+   }
+  },
+  "Sengera": {
+   "petrol": {
+    "price": 225.13,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.33,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.9,
+    "change": -24.55
+   }
+  },
+  "Serem": {
+   "petrol": {
+    "price": 224.05,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.25,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.83,
+    "change": -24.54
+   }
+  },
+  "Siaya": {
+   "petrol": {
+    "price": 223.7,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.9,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.48,
+    "change": -24.55
+   }
+  },
+  "Sigor": {
+   "petrol": {
+    "price": 225.99,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 227.18,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 197.76,
+    "change": -24.55
+   }
+  },
+  "Sindo": {
+   "petrol": {
+    "price": 224.59,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.78,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.36,
+    "change": -24.55
+   }
+  },
+  "Sioport": {
+   "petrol": {
+    "price": 224.55,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.74,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.31,
+    "change": -24.56
+   }
+  },
+  "Sipili": {
+   "petrol": {
+    "price": 227.94,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 228.74,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 199.22,
+    "change": -24.62
+   }
+  },
+  "Sololo": {
+   "petrol": {
+    "price": 237.29,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 238.09,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 208.56,
+    "change": -24.63
+   }
+  },
+  "Sondu": {
+   "petrol": {
+    "price": 223.34,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.52,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.1,
+    "change": -24.56
+   }
+  },
+  "Songor": {
+   "petrol": {
+    "price": 224.74,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.93,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.51,
+    "change": -24.55
+   }
+  },
+  "Sotik": {
+   "petrol": {
+    "price": 224.32,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.51,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.08,
+    "change": -24.55
+   }
+  },
+  "Soy": {
+   "petrol": {
+    "price": 223.17,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.37,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 194.95,
+    "change": -24.55
+   }
+  },
+  "Tambach": {
+   "petrol": {
+    "price": 223.24,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.44,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.01,
+    "change": -24.55
+   }
+  },
+  "Tarbaj": {
+   "petrol": {
+    "price": 238.29,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 239.08,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 209.56,
+    "change": -24.63
+   }
+  },
+  "Taru": {
+   "petrol": {
+    "price": 221.24,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 222.04,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 192.52,
+    "change": -24.62
+   }
+  },
+  "Taveta": {
+   "petrol": {
+    "price": 225.12,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.91,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.4,
+    "change": -24.62
+   }
+  },
+  "Tenges": {
+   "petrol": {
+    "price": 224.74,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.93,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.51,
+    "change": -24.55
+   }
+  },
+  "Thika": {
+   "petrol": {
+    "price": 223.63,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.43,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 194.91,
+    "change": -24.62
+   }
+  },
+  "Timboroa": {
+   "petrol": {
+    "price": 223.55,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.75,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.32,
+    "change": -24.56
+   }
+  },
+  "Tindiret": {
+   "petrol": {
+    "price": 224.61,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.81,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.39,
+    "change": -24.55
+   }
+  },
+  "Tot": {
+   "petrol": {
+    "price": 225.03,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 226.22,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 196.8,
+    "change": -24.56
+   }
+  },
+  "Turbi": {
+   "petrol": {
+    "price": 236.25,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 237.04,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 207.52,
+    "change": -24.63
+   }
+  },
+  "Turbo": {
+   "petrol": {
+    "price": 223.1,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.29,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 194.86,
+    "change": -24.55
+   }
+  },
+  "Ugunja": {
+   "petrol": {
+    "price": 223.85,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.05,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.63,
+    "change": -24.55
+   }
+  },
+  "Usenge": {
+   "petrol": {
+    "price": 224.07,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.26,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.84,
+    "change": -24.55
+   }
+  },
+  "Voi": {
+   "petrol": {
+    "price": 222.85,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 223.64,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 194.13,
+    "change": -24.61
+   }
+  },
+  "Wajir": {
+   "petrol": {
+    "price": 238.54,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 239.33,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 209.81,
+    "change": -24.63
+   }
+  },
+  "Wamba": {
+   "petrol": {
+    "price": 227.46,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 228.65,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 199.23,
+    "change": -24.55
+   }
+  },
+  "Webuye": {
+   "petrol": {
+    "price": 223.86,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 225.05,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.63,
+    "change": -24.56
+   }
+  },
+  "Wundanji": {
+   "petrol": {
+    "price": 223.66,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.45,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 194.94,
+    "change": -24.62
+   }
+  },
+  "Ziwa": {
+   "petrol": {
+    "price": 223.49,
+    "change": -3.0
+   },
+   "diesel": {
+    "price": 224.69,
+    "change": -3.0
+   },
+   "kerosene": {
+    "price": 195.25,
+    "change": -24.56
+   }
+  }
+ }
+}

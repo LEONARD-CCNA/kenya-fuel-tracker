@@ -21,3 +21,14 @@ def test_the_page_is_built_and_escapes_what_it_reads(tmp_path, monkeypatch):
     assert "late review" in page
     assert (tmp_path / "docs" / "data" / "pump_prices.csv").exists()
     assert "http://" not in page and "<script src" not in page  # nothing loaded from elsewhere
+
+
+def test_latest_json_has_every_town_with_its_change():
+    prices = {(p.start, p.town): p for p in period(date(2025, 11, 15), towns(base=180)) + period(date(2025, 12, 15), towns(base=184))}
+    prices.pop((date(2025, 11, 15), "Nairobi"))  # a town that wasn't in the list before has no change to show
+    out = site.latest(prices)
+    assert out["period"]["start"] == "2025-12-15" and out["previous_period"]["start"] == "2025-11-15"
+    assert out["towns"]["Nairobi"]["petrol"]["change"] is None
+    other = next(t for t in out["towns"] if t != "Nairobi")
+    assert out["towns"][other]["petrol"]["change"] == 4.0
+    assert site.latest({}) == {"period": None, "towns": {}}

@@ -48,6 +48,7 @@ The data is plain CSV:
 
 - **`data/pump_prices.csv`**: `start, end, town, petrol, diesel, kerosene`, in KES a litre, one row per town per period.
 - **`data/cpi.csv`**: `month, cpi_index, inflation, food_inflation, housing_inflation, transport_inflation`. The index has February 2019 as 100, and inflation is the % change on the same month a year before.
+- **[`latest.json`](https://leonard-ccna.github.io/kenya-fuel-tracker/data/latest.json)**, served from the site: the current list as JSON, with every town's change on the list before. Any web page or app can fetch it.
 - **`data/sources.json`**: when each source was last read and what it returned.
 
 ## How it's built
@@ -68,7 +69,7 @@ src/fueltracker/
 
 ## Tests
 
-`pytest` runs 21 tests on saved copies of each source's format, with no network:
+`pytest` runs 22 tests on saved copies of each source's format, with no network:
 
 - reading EPRA's table and the IMF's XML, and refusing a page whose columns, dates or prices have changed
 - polite fetching: waiting and retrying after a 403, giving up after three tries, not retrying a 404, an honest User-Agent, and obeying `robots.txt`

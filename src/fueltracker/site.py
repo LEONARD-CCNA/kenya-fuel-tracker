@@ -49,9 +49,27 @@ def build(root: Path) -> Path:
     for f in ("pump_prices.csv", "cpi.csv", "updates.md"):
         if (data / f).exists():
             shutil.copyfile(data / f, out / "data" / f)
+    (out / "data" / "latest.json").write_text(json.dumps(latest(prices), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     (out / ".nojekyll").write_text("")
     (out / "index.html").write_text(render(prices, cpi, meta), encoding="utf-8")
     return out / "index.html"
+
+
+def latest(prices) -> dict:
+    """The newest price list as plain data, for other people's apps: every town, with the change on the list before."""
+    ps = A.periods(prices)
+    if not ps:
+        return {"period": None, "towns": {}}
+    now, before = ps[-1], ps[-2] if len(ps) > 1 else None
+    out = {}
+    for town, t in sorted(now.prices.items()):
+        old = before.prices.get(town) if before else None
+        out[town] = {f: {"price": getattr(t, f), "change": A.change(getattr(old, f) if old else None, getattr(t, f))}
+                     for f in A.FUELS}
+    return {"currency": "KES", "unit": "litre", "source": "EPRA maximum pump prices",
+            "period": {"start": now.start.isoformat(), "end": now.end.isoformat()},
+            "previous_period": {"start": before.start.isoformat(), "end": before.end.isoformat()} if before else None,
+            "towns": out}
 
 
 def render(prices, cpi, meta) -> str:
@@ -243,6 +261,8 @@ select, input { font: inherit; color: var(--ink); background: var(--surface); bo
 .town-card { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 14px 0 4px; }
 .town-card div b { display: block; font-size: 1.6rem; letter-spacing: -.01em; }
 .town-card div span { color: var(--ink-2); font-size: .86rem; }
+.town-card div .fill { display: block; margin-top: 4px; color: var(--ink); font-weight: 600; }
+#litres { width: 8rem; }
 .tablewrap { max-height: 420px; overflow: auto; border-top: 1px solid var(--line); margin-top: 10px; }
 .tablewrap table { margin-top: 0; } .tablewrap th { position: sticky; top: 0; background: var(--surface); }
 footer { color: var(--ink-2); font-size: .88rem; margin-top: 26px; }
@@ -279,7 +299,7 @@ JS = r"""
 
   // The town finder and the sortable table of every town.
   var data = JSON.parse(document.getElementById("towns").textContent);
-  var towns = data.towns, select = document.getElementById("town"), card = document.getElementById("town-card");
+  var towns = data.towns, select = document.getElementById("town"), card = document.getElementById("town-card"), litres = document.getElementById("litres");
   var nairobi = towns.filter(function (t) { return t.town === "Nairobi"; })[0];
   function money(v) { return v == null ? "–" : v.toLocaleString("en-KE", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
   function diff(v, ref, label) {
@@ -299,11 +319,20 @@ JS = r"""
       if (name !== "Nairobi") parts.push(diff(t[f[0]], nairobi[f[0]], "Nairobi"));
       if (prev[f[0]] != null) parts.push(diff(t[f[0]], prev[f[0]], "last month"));
       s.textContent = parts.filter(Boolean).join(", ");
-      div.appendChild(b); div.appendChild(s); card.appendChild(div);
+      div.appendChild(b); div.appendChild(s);
+      var tank = parseFloat(litres.value);
+      if (tank > 0 && t[f[0]] != null) {
+        var fill = document.createElement("span");
+        fill.className = "fill";
+        fill.textContent = "KES " + money(tank * t[f[0]]) + " for " + tank.toLocaleString("en-KE") + (tank === 1 ? " litre" : " litres");
+        div.appendChild(fill);
+      }
+      card.appendChild(div);
     });
   }
   select.value = "Nairobi"; show("Nairobi");
   select.addEventListener("change", function () { show(select.value); });
+  litres.addEventListener("input", function () { show(select.value); });
 
   var body = document.getElementById("town-rows"), filter = document.getElementById("filter"), sortKey = "town", asc = true;
   function draw() {
@@ -380,7 +409,7 @@ PAGE = """<!DOCTYPE html>
 <section aria-labelledby="towns-h">
   <h2 id="towns-h">Every town, {period}</h2>
   <p class="lede">Super petrol is cheapest in {cheapest} and dearest in {dearest}. EPRA's prices include the cost of moving fuel inland from Mombasa, where it lands, so towns far from the coast pay more.</p>
-  <div class="finder"><label for="town">Your town<select id="town"></select></label></div>
+  <div class="finder"><label for="town">Your town<select id="town"></select></label><label for="litres">Litres to fill<input id="litres" type="number" inputmode="decimal" min="1" max="1000" step="any" placeholder="40"></label></div>
   <div class="town-card" id="town-card" aria-live="polite"></div>
   <div class="finder"><label for="filter">Search the table<input id="filter" type="search" placeholder="Town name"></label><span class="sub" id="count"></span></div>
   <div class="tablewrap"><table><thead><tr>
@@ -418,7 +447,7 @@ PAGE = """<!DOCTYPE html>
     </div>
     <div>
       <p>An update runs on the 15th and 16th of every month, after EPRA's announcement, and on the 1st. Before anything is saved it checks that prices are in a sensible range, that every period has Nairobi and enough towns, and that no month of consumer prices is missing. What each update changed is in the <a href="data/updates.md">update log</a>.</p>
-      <p>Download: <a href="data/pump_prices.csv">pump_prices.csv</a> (every town and period), <a href="data/cpi.csv">cpi.csv</a> (the index and inflation by month).</p>
+      <p>Download: <a href="data/pump_prices.csv">pump_prices.csv</a> (every town and period), <a href="data/cpi.csv">cpi.csv</a> (the index and inflation by month), <a href="data/latest.json">latest.json</a> (the current list with the change on the last one, for use in other apps).</p>
     </div>
   </div>
 </section>
